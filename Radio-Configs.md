@@ -1,0 +1,1 @@
+Create the radio configs file to the required radio specifications
