@@ -1,0 +1,1 @@
+Connect Comms MCU to the system can bus.
